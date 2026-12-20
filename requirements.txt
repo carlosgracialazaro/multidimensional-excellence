@@ -1,0 +1,12 @@
+# The network structure of multidimensional excellence
+# Direct Python dependencies for main/ and SI/ (reference environment: Python 3.12.16).
+# Install from the repository root with: python -m pip install -r requirements.txt
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+
+# External tools for specific workflows (install separately).
+# Curveball checks and dominance analysis: g++ with C++17 support.
+# Cycling source audit: Bash and awk.
+# Swimming source retrieval and extraction: Bash, curl, sha256sum and pdftotext (Poppler).

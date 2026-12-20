@@ -1,0 +1,5 @@
+alpha=0.0: exact enumerated mean 0.91250000, variance 0.03609375; filtration verified
+alpha=0.2: exact enumerated mean 1.05200000, variance 0.05363200; filtration verified
+alpha=0.5: exact enumerated mean 1.30625000, variance 0.10949219; filtration verified
+alpha=0.95: exact enumerated mean 1.78887500, variance 0.31584559; filtration verified
+Heterogeneous network exact conditional means verified.

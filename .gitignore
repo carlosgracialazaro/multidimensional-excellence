@@ -1,0 +1,59 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+*.tmp.*
+*.log
+
+# Local builds of the C++ checks
+*.o
+*.obj
+*.exe
+a.out
+/SI/FIS/code_data/structure/curve
+/SI/UCI/audit/curve
+/SI/robustness/dominance
+
+# Original downloads and local extracts. Keep processed data/ directories.
+raw/
+results_2021_10_08.csv
+
+# LaTeX build products. Keep generated tables and figures.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Local working copies and previews
+/FIS_pilot_v*/
+/SI/UCI_previous/
+/SI/robustness/preview.pdf
+/SI/robustness/preview.tex

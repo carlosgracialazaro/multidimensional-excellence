@@ -1,0 +1,30 @@
+cff-version: "1.2.0"
+message: >-
+  If you use this software, please cite the accompanying manuscript
+  and identify the repository release or commit used in your analysis.
+type: software
+title: "Multidimensional excellence: Code for rank aggregation and bipartite network analysis"
+authors:
+  - family-names: "Gracia-Lázaro"
+    given-names: "Carlos"
+    affiliation: "Universidad San Jorge"
+    orcid: "https://orcid.org/0000-0002-9769-8796"
+license: MIT
+keywords:
+  - bipartite networks
+  - rank aggregation
+  - specialization
+  - versatility
+  - null models
+  - sports analytics
+preferred-citation:
+  type: unpublished
+  title: "The network structure of multidimensional excellence: Rank aggregation, specialization and versatility"
+  authors:
+    - family-names: "Gracia-Lázaro"
+      given-names: "Carlos"
+      affiliation: "Universidad San Jorge"
+      orcid: "https://orcid.org/0000-0002-9769-8796"
+  year: 2026
+  notes: "Working manuscript, Dec 20, 2026 (probably published under a different title)."
+  

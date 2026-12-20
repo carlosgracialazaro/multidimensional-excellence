@@ -1,0 +1,3 @@
+Cycling: ranked, LAP, DNF markers 6171 236 0
+Swimming 17 {'OK': 5466, 'DNS': 165, 'DSQ': 47}
+Swimming 12 {'OK': 4460, 'DNS': 138, 'DSQ': 35}

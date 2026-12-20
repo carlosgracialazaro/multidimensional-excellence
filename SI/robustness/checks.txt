@@ -1,0 +1,2 @@
+35190 sample pairs checked by independent linear assignment, including duplicate profiles
+34 strata, 23800 grid runs, peak limit, margins and pair totals OK

@@ -1,0 +1,10 @@
+import pandas as pd
+def read(n):return pd.read_csv('data/'+n+'.csv')
+s=read('summary')
+print(s.round(4).to_string(index=False))
+print(s.sum(numeric_only=True)[:11])
+t=read('structural').groupby(['match','year','sex'])[['eligible','observed','expected']].sum()
+print(t.round(2)); print(t.groupby(level=0).sum())
+print(read('performance').round(5).to_string(index=False))
+print(read('pairs').groupby('type')[['O','H','H0','HI','margins','alignment']].sum())
+print(read('sensitivity').groupby('added').agg({'n_extended':'sum','improved':'sum','tau_b':['min','max']}))
